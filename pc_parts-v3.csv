@@ -1,0 +1,91 @@
+id,name,price,in stock
+1,AMD Ryzen 9 9950X 16-Core Processor,649.0,50
+2,AMD Ryzen 9 9900X 12-Core Processor,449.0,50
+3,AMD Ryzen 7 9800X3D 8-Core Gaming Processor,479.0,50
+4,AMD Ryzen 7 9700X 8-Core Processor,359.0,50
+5,AMD Ryzen 5 9600X 6-Core Processor,279.0,50
+6,AMD Ryzen 7 7800X3D 8-Core Processor,399.99,50
+7,AMD Ryzen 5 7600X 6-Core Processor,199.99,50
+8,Intel Core Ultra 9 285K 24-Core Processor,589.99,50
+9,Intel Core Ultra 7 265K 20-Core Processor,394.99,50
+10,Intel Core Ultra 5 245K 14-Core Processor,309.99,50
+11,Intel Core i9-14900K 24-Core Processor,439.99,50
+12,Intel Core i7-14700K 20-Core Processor,349.99,50
+13,Intel Core i5-14600K 14-Core Processor,249.99,50
+14,NVIDIA GeForce RTX 5090 32GB GDDR7 Founders Edition,1999.99,50
+15,ASUS ROG Astral GeForce RTX 5090 OC 32GB,2499.99,50
+16,MSI Gaming Trio GeForce RTX 5080 16GB GDDR7,1149.99,50
+17,NVIDIA GeForce RTX 5080 16GB GDDR7 Founders Edition,999.99,50
+18,Gigabyte Windforce GeForce RTX 5070 Ti 16GB,749.99,50
+19,ASUS Prime GeForce RTX 5070 12GB GDDR7,549.99,50
+20,Sapphire Nitro+ AMD Radeon RX 9070 XT 16GB,649.99,50
+21,XFX Swift AMD Radeon RX 9070 16GB,549.99,50
+22,PowerColor Hellhound AMD Radeon RX 7800 XT 16GB,479.99,50
+23,ASRock Challenger Intel Arc B580 12GB GDDR6,249.99,50
+24,Sparkle Titan OC Intel Arc B570 10GB GDDR6,219.99,50
+25,ASUS ROG Crosshair X870E Hero AM5 ATX Motherboard,699.99,50
+26,MSI MAG X870 Tomahawk WiFi AM5 ATX Motherboard,299.99,50
+27,Gigabyte B850 AORUS Elite WiFi7 AM5 ATX Motherboard,229.99,50
+28,ASRock B650M Pro RS WiFi AM5 Micro-ATX Motherboard,149.99,50
+29,ASUS ROG Maximus Z890 Hero LGA1851 ATX Motherboard,649.99,50
+30,MSI PRO Z890-A WiFi LGA1851 ATX Motherboard,259.99,50
+31,Gigabyte Z790 Eagle AX LGA1700 ATX Motherboard,179.99,50
+32,ASUS ROG Strix B850-I Gaming WiFi AM5 Mini-ITX Motherboard,299.99,50
+33,Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL30,114.99,50
+34,G.Skill Trident Z5 Neo RGB 32GB (2x16GB) DDR5-6000 CL30,119.99,50
+35,G.Skill Trident Z5 Royal 64GB (2x32GB) DDR5-6400 CL32,239.99,50
+36,Crucial Pro 32GB (2x16GB) DDR5-5600 UDIMM Kit,89.99,50
+37,TeamGroup T-Force Delta RGB 32GB (2x16GB) DDR5-6400 CL32,109.99,50
+38,Kingston FURY Beast 64GB (2x32GB) DDR5-6000 CL30,209.99,50
+39,Corsair Vengeance LPX 32GB (2x16GB) DDR4-3600 CL18,69.99,50
+40,G.Skill Ripjaws V 16GB (2x8GB) DDR4-3200 CL16,39.99,50
+41,Samsung 990 PRO 2TB PCIe 4.0 NVMe M.2 SSD,169.99,50
+42,Samsung 990 PRO 4TB PCIe 4.0 NVMe M.2 SSD,319.99,50
+43,Western Digital WD_BLACK SN850X 2TB NVMe M.2 SSD,159.99,50
+44,Crucial T705 2TB PCIe Gen5 NVMe M.2 SSD with Heatsink,259.99,50
+45,Crucial P3 Plus 1TB PCIe 4.0 NVMe M.2 SSD,64.99,50
+46,SK hynix Platinum P41 2TB PCIe 4.0 NVMe M.2 SSD,149.99,50
+47,Sabrent Rocket 5 2TB PCIe Gen5 NVMe M.2 SSD,289.99,50
+48,Samsung 870 EVO 1TB 2.5-Inch SATA III Internal SSD,89.99,50
+49,Seagate BarraCuda 4TB 5400 RPM 3.5-Inch Internal HDD,84.99,50
+50,Western Digital Red Plus 8TB NAS 3.5-Inch Internal HDD,189.99,50
+51,Corsair RM850x (2024) 850W 80+ Gold ATX 3.1 Modular PSU,149.99,50
+52,Corsair RM1000x Shift 1000W 80+ Gold ATX 3.0 Modular PSU,189.99,50
+53,Seasonic Vertex GX-1000 1000W 80+ Gold ATX 3.0 Modular PSU,199.99,50
+54,Seasonic Prime TX-1300 1300W 80+ Titanium ATX 3.0 PSU,429.99,50
+55,MSI MAG A750GL PCIE5 750W 80+ Gold Modular PSU,94.99,50
+56,be quiet! Dark Power 13 850W 80+ Titanium Modular PSU,249.99,50
+57,Cooler Master V850 SFX Gold ATX 3.0 850W Modular PSU,159.99,50
+58,EVGA SuperNOVA 650 GT 650W 80+ Gold Modular PSU,84.99,50
+59,Fractal Design North Charcoal Black Tempered Glass Mid-Tower,139.99,50
+60,Fractal Design Terra Jade Mini-ITX Small Form Factor Case,179.99,50
+61,Lian Li O11 Vision Compact Black Mid-Tower ATX Case,119.99,50
+62,Lian Li Lancool 216 RGB Black Tempered Glass Mid-Tower,99.99,50
+63,NZXT H6 Flow Dual-Chamber Mid-Tower ATX Case White,109.99,50
+64,NZXT H9 Flow Dual-Chamber Mid-Tower ATX Case Black,159.99,50
+65,Corsair 4000D Airflow Tempered Glass Mid-Tower Black,89.99,50
+66,Phanteks NV7 Full-Tower Showcase Chassis White,219.99,50
+67,Montech Air 903 Max High-Airflow Mid-Tower Case,74.99,50
+68,HYTE Y70 Touch Infinite Dual-Chamber Mid-Tower Case,379.99,50
+69,Thermalright Phantom Spirit 120 SE Dual-Tower Air Cooler,35.9,50
+70,Noctua NH-D15 G2 Standard Dual-Tower CPU Cooler,149.95,50
+71,Noctua NH-U12A chromax.black 120mm Single-Tower Cooler,129.95,50
+72,be quiet! Dark Rock Pro 5 Dual-Tower CPU Cooler,89.99,50
+73,DeepCool AK620 Digital Dual-Tower CPU Cooler Black,69.99,50
+74,ARCTIC Liquid Freezer III 360 Black AIO Liquid Cooler,107.99,50
+75,ARCTIC Liquid Freezer III 240 A-RGB White AIO Cooler,98.99,50
+76,Corsair iCUE LINK H150i LCD 360mm Liquid CPU Cooler,249.99,50
+77,NZXT Kraken Elite 360 RGB (2024) AIO Liquid Cooler,279.99,50
+78,Lian Li Galahad II Trinity Performance 360mm AIO Cooler,169.99,50
+79,Noctua NF-A12x25 PWM chromax.black.swap 120mm Fan,34.95,50
+80,ARCTIC P12 PWM PST 120mm Case Fan 5-Pack Black,34.99,50
+81,Lian Li UNI FAN SL-INF 120 RGB 3-Pack with Controller,99.99,50
+82,Corsair iCUE LINK RX120 RGB 120mm PWM Fan Triple Pack,119.99,50
+83,Phanteks T30-120 High-Performance 120mm PWM Fan 3-Pack,84.99,50
+84,Thermal Grizzly Kryonaut Extreme High-Performance Thermal Paste 2g,21.99,50
+85,Noctua NT-H2 3.5g Thermal Compound Paste,12.95,50
+86,CableMod Pro ModMesh 12V-2x6 16-Pin PCIe Cable Kit Black,49.9,50
+87,Thermalright LGA1700/1851 CPU Contact Frame Black,9.99,50
+88,ASUS ThunderboltEX 4 PCIe Expansion Card,109.99,50
+89,Elgato 4K Pro Internal PCIe Capture Card,279.99,51
+90,Creative Sound Blaster AE-7 Hi-Res PCIe Sound Card,229.99,50
